@@ -10,8 +10,8 @@ import lombok.NoArgsConstructor;
 public class GitUserDTO {
     private String login;
     private String name;
-    private String publicRepos;
-    private String followers;
+    private Integer public_repos;
+    private Integer followers;
     private String location;
     private String bio;
 }
